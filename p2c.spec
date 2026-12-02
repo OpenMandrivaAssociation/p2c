@@ -3,10 +3,10 @@
 Summary:	A Pascal to C translator
 Name:		p2c
 Version:	1.22
-Release:	30
+Release:	31
 License:	GPLv2
 Group:		Development/Other
-Url:		https://www.synaptics.com/people/daveg/
+Url:		http://users.fred.net/tds/lab/p2c/
 Source0:	ftp://csvax.cs.caltech.edu/pub/p2c-1.22.tar.bz2
 Source100:	p2c.rpmlintrc
 Patch2:		p2c-newpatch.patch
